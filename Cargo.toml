@@ -3,7 +3,7 @@ name = "sigmaos_desktop_environment"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-description = "SigmaOS desktop-environment component inspired by Linux Mint / Omarchy / Arch Linux."
+description = "SigmaOS desktop-environment component inspired by Linux Mint / SigmaOS / Arch Linux."
 
 [lib]
 name = "sigmaos_desktop_environment"

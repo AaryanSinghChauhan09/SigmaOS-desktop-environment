@@ -1,6 +1,6 @@
 ---
 name: sigmaos-desktop-environment-maintenance
-description: Maintain SigmaOS-desktop-environment (system): Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
+description: "Maintain SigmaOS-desktop-environment (system): Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue"
 ---
 
 # SigmaOS-desktop-environment Maintenance & Parity Skill

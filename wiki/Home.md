@@ -1,5 +1,15 @@
-# SigmaOS-desktop-environment
+# SigmaOS-desktop-environment Wiki
 
-The dedicated GitHub Wiki is not initialized, so the repository hosts its component page here: [GITHUB-WIKI.md](../GITHUB-WIKI.md).
+Welcome to the SigmaOS-desktop-environment documentation.
 
-The repository-hosted page records current implementation status, architecture boundaries, connections, agent rules, gaps, roadmap, and verification evidence.
+Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue.
+
+## Pages
+
+- [desktop-environment_Wiki](desktop-environment_Wiki.md)
+
+## Quick links
+
+- [README](../README.md) — quick-start and usage
+- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
+- [STATUS.md](../STATUS.md) — component status and agent notes

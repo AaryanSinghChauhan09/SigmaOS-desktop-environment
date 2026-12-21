@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-desktop-environment
 - **Description:** Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
-- **Implementation:** Rust crate — 2 source file(s), ~291 LOC
+- **Implementation:** Rust — 3 source file(s), ~301 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 

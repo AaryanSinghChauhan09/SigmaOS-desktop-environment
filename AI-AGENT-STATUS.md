@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~291 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): link in-repo GITHUB-WIKI.md fallback page (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment
-- **Unpushed commits:** 0
+- **Unpushed commits:** 3
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —

@@ -3,7 +3,7 @@ name = "sigmaos_desktop_environment"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS desktop-environment component inspired by Linux Mint / SigmaOS / Arch Linux."
+description = "Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue"
 
 [lib]
 name = "sigmaos_desktop_environment"

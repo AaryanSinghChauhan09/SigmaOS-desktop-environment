@@ -3,6 +3,7 @@ name = "sigmaos_desktop_environment"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment"
 description = "Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue"
 
 [lib]

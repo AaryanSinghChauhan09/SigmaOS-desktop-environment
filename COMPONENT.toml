@@ -5,7 +5,7 @@ description = "Polyglot desktop environment, compositor, shell, panels, menus, a
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['desktop-environment-core', 'workspace-switcher', 'panel-bridge']
-upstream_inspirations = ['https://github.com/linuxmint/cinnamon']
+upstream = ["https://github.com/linuxmint/cinnamon"]
 [contract]
 provides = []
 depends_on = ["SigmaOS-system"]

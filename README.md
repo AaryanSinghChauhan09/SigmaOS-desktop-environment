@@ -1,7 +1,7 @@
 # SigmaOS-desktop-environment
 
 - **Description:** Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
-- **Language:** Rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~291 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-system`
@@ -57,4 +57,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — declared dependency

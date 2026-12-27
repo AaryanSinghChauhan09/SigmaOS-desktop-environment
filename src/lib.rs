@@ -162,6 +162,17 @@ impl DesktopConfig {
     }
 }
 
+/// Backwards-compatible component handle (kept for existing callers/tests).
+#[derive(Debug, Default)]
+pub struct Component;
+
+impl Component {
+    /// Create the component handle.
+    pub fn new() -> Self {
+        Self
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -221,16 +232,5 @@ mod tests {
     fn empty_exec_fails() {
         let mut c = DesktopConfig::new();
         assert!(matches!(c.exec_once("  "), Err(DesktopError::EmptyExec)));
-    }
-}
-
-/// Backwards-compatible component handle (kept for existing callers/tests).
-#[derive(Debug, Default)]
-pub struct Component;
-
-impl Component {
-    /// Create the component handle.
-    pub fn new() -> Self {
-        Self
     }
 }

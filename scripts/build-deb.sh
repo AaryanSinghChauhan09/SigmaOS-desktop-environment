@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
- Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
+ SigmaOS component: Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

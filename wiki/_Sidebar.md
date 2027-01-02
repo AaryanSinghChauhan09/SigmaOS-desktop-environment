@@ -2,6 +2,7 @@
 
 - [Home](Home.md) — SigmaOS-desktop-environment Wiki
 - [desktop-environment_Wiki](desktop-environment_Wiki.md) — SigmaOS-desktop-environment Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-desktop-environment — Development Plan
 
 ## Fleet
 
